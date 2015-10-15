@@ -2,7 +2,7 @@
 
 Ebiso is a small program written in C, that creates UEFI bootable ISO image.
 
-Its original intention was to help [ReaR](https://github.com/rear/rear) create UEFI bootable ISO on SLES11 where its standard tools lacks this option.
+Its original intention was to help [ReaR](https://github.com/rear/rear) create UEFI bootable ISO on SLES11, where its standard tools lacks this option.
 
 Testing was done so far on **SLES11** (with BL460 Gen9/VirtualBox/KVM) and **Centos** (VirtualBox/KVM). If you've tested ebiso on other OSes or hardware please let me know the results.
  
