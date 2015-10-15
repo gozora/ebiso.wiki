@@ -12,3 +12,6 @@
         -R, --rock-ridge                     Use Rock Ridge Interchange Protocol (RRIP).
         -h, --help                           This screen.
         -v, --version                        Display version.
+
+### Example:
+    # ebiso -R -o /tmp/bootable.iso -e boot/centos.img /tmp/bootdirfiles
