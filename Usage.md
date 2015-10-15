@@ -1,5 +1,3 @@
-## Welcome to the ebiso wiki!
-
 ### Usage:
     ebiso -e FILE -o FILE [-R] WORK_DIR
     ebiso -h
