@@ -5,6 +5,6 @@
 I'm working on them only for my own content, and hope that they might be useful for someone in the future.
 ***
 
-* support for full 255 bytes of file name length (v0.2.0)
+* support for full 255 bytes of file name length (v0.1.2)
 * Rockridge deep directory structure (v0.3.0)
 * correct handling of symlinks (tbd)
