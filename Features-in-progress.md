@@ -1,4 +1,4 @@
-### Features I'm working on currently or plan to add in the future
+#### Features I'm working on currently or plan to add in the future
 
 **Absence of these features should not have any affect on basic ebiso functionality and integration with ReaR.**
 
