@@ -1,0 +1,10 @@
+### Features I'm working on currently or plan to add in the future
+
+**Absence of these features should not have any affect on basic ebiso functionality and integration with ReaR.**
+
+I'm working on them only for my own content, and hope that they might be useful for someone in the future.
+***
+
+* support for full 255 bytes of file name length (v0.2.0)
+* Rockridge deep directory structure (v0.3.0)
+* correct handling of symlinks (tbd)
