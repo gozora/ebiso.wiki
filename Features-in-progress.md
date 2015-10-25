@@ -1,6 +1,6 @@
 #### Features I'm working on currently or plan to add in the future
 
-**Absence of these features should not have any affect on basic ebiso functionality and integration with ReaR.**
+_Absence of these features should not have any affect on basic ebiso functionality and integration with ReaR!_
 
 I'm working on them only for my own content, and hope that they might be useful for someone in the future.
 ***
