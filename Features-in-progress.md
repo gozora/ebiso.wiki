@@ -8,4 +8,4 @@ I'm working on them only for my own content, and hope that they might be useful 
 * ~~support for full 255 bytes of file name length (v0.1.2)~~
 * Rockridge deep directory structure (v0.2.0)
 * correct handling of symlinks (tbd)
-* correct handling of sparse files
+* correct handling of sparse files (tbd)
