@@ -1,4 +1,4 @@
-* to use ebiso with ReaR add following option to **/etc/rear/local.conf** or **/etc/rear/site.conf**
+To use ebiso with ReaR add following option to **/etc/rear/local.conf** or **/etc/rear/site.conf**
 
 `ISO_MKISOFS_BIN=<full_path_to_ebiso>/ebiso`
 
