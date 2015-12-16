@@ -9,3 +9,4 @@ I'm working on them only for my own content, and hope that they might be useful 
 * ~~full support of symlinks (v0.2.1)~~
 * correct handling of sparse files (tbd)
 * deep directory structure (tbd)
+* device special files (block, characters, pipes ...) handling (tdb)
